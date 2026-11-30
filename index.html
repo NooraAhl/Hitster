@@ -1,231 +1,145 @@
 
-<?php
-$id = isset($_GET['id']) ? $_GET['id'] : '';
-
-if ($id !== '') {
-    header("Location: https://hitster-2qx.pages.dev/?id=" . urlencode($id), true, 302);
-    exit;
-}
-
-header("Location: https://hitster-2qx.pages.dev/", true, 302);
-exit;
-
 <!DOCTYPE html>
 <html lang="fi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="theme-color" content="#101014">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Hitster – Musiikkikortti</title>
 
-<title>Hitster – Music Game</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-<style>
-* {
-    box-sizing: border-box;
-}
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #111;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+    }
 
-body {
-    margin: 0;
-    min-height: 100vh;
-    min-height: 100dvh;
-    background:
-        radial-gradient(ellipse at 50% 20%, #39302a 0%, transparent 55%),
-        linear-gradient(160deg, #17151b, #09090c);
-    color: #fff;
-    font-family: Arial, sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 22px;
-}
+    .card {
+      width: 100%;
+      max-width: 420px;
+      padding: 40px 24px;
+      background: #202020;
+      border: 2px solid #444;
+      border-radius: 24px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    }
 
-.container {
-    width: 100%;
-    max-width: 430px;
-    text-align: center;
-}
+    h1 {
+      margin: 0 0 12px;
+      font-size: 30px;
+      letter-spacing: 2px;
+    }
 
-.logo {
-    font-size: 35px;
-    font-weight: 900;
-    letter-spacing: 5px;
-    color: #f0d49b;
-}
+    .subtitle {
+      margin: 0 0 32px;
+      color: #bbb;
+      font-size: 16px;
+    }
 
-.subtitle {
-    font-size: 10px;
-    letter-spacing: 4px;
-    color: #b7a17c;
-    margin-top: 9px;
-}
+    .card-number {
+      margin: 24px 0;
+      font-size: 23px;
+      font-weight: bold;
+    }
 
-.card {
-    margin-top: 45px;
-    padding: 35px 23px;
-    border-radius: 27px;
-    background: linear-gradient(145deg, #29262d, #1d1b21);
-    border: 1px solid #49414a;
-    box-shadow: 0 25px 70px #0009;
-}
+    .play-button {
+      display: inline-block;
+      width: 100%;
+      padding: 18px 24px;
+      border-radius: 50px;
+      background: #1ed760;
+      color: #111;
+      font-size: 22px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
 
-.number {
-    display: inline-block;
-    border: 1px solid #a68b60;
-    color: #e6c891;
-    padding: 9px 17px;
-    border-radius: 30px;
-    font-size: 11px;
-    letter-spacing: 2px;
-}
+    .play-button:hover {
+      background: #35ed78;
+      transform: scale(1.03);
+    }
 
-.disc {
-    width: 125px;
-    height: 125px;
-    border-radius: 50%;
-    margin: 35px auto;
-    background: radial-gradient(circle,
-        #d9c18c 0 5%,
-        #242127 6% 18%,
-        #45404a 19% 23%,
-        #17151b 24% 60%,
-        #6c5a45 61% 63%,
-        #17151b 64%);
-    box-shadow: 0 0 35px #d9b66f30;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+    .error {
+      display: none;
+      margin-top: 24px;
+      color: #ff7777;
+      line-height: 1.5;
+    }
 
-.disc-center {
-    width: 15px;
-    height: 15px;
-    background: #d9b66f;
-    border-radius: 50%;
-}
-
-h1 {
-    font-size: 27px;
-    margin: 10px 0;
-    font-weight: 800;
-}
-
-.description {
-    color: #aaa4af;
-    font-size: 14px;
-    line-height: 1.6;
-    margin: 13px 0 28px;
-}
-
-.play {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    width: 100%;
-    padding: 20px;
-    border-radius: 50px;
-    background: linear-gradient(135deg, #f1d59d, #c49c5d);
-    color: #17130e;
-    text-decoration: none;
-    font-size: 19px;
-    font-weight: 900;
-    letter-spacing: 3px;
-    box-shadow: 0 8px 25px #d9b66f30;
-    transition: transform .15s, opacity .15s;
-}
-
-.play:active {
-    transform: scale(.96);
-    opacity: .85;
-}
-
-.note {
-    margin-top: 25px;
-    color: #8e8994;
-    font-size: 12px;
-    line-height: 1.6;
-}
-
-.footer {
-    margin-top: 35px;
-    color: #827765;
-    font-size: 10px;
-    letter-spacing: 3px;
-}
-
-.error {
-    color: #ff9999;
-    display: none;
-    margin-top: 20px;
-    font-size: 14px;
-}
-</style>
+    .footer {
+      margin-top: 32px;
+      color: #888;
+      font-size: 12px;
+    }
+  </style>
 </head>
 
 <body>
+  <main class="card">
+    <h1>HITSTER</h1>
+    <p class="subtitle">Musiikkikortti</p>
 
-<div class="container">
+    <div class="card-number" id="cardNumber">
+      Ladataan korttia...
+    </div>
 
-    <div class="logo">HITSTER</div>
-    <div class="subtitle">THE MUSIC TIMELINE GAME</div>
+    <a
+      class="play-button"
+      id="playButton"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      style="display: none;"
+    >
+      ▶ PLAY
+    </a>
 
-    <div class="card">
-
-        <div class="number" id="cardNumber">
-            MUSIIKKIKORTTI #---
-        </div>
-
-        <div class="disc">
-            <div class="disc-center"></div>
-        </div>
-
-        <h1>Valmis kuuntelemaan?</h1>
-
-        <div class="description">
-            Paina alta käynnistääksesi kappaleen.
-        </div>
-
-        <a class="play" id="playButton" href="#" target="_blank">
-            <span>▶</span>
-            PLAY
-        </a>
-
-        <div class="note">
-            Artistia ja kappaleen nimeä ei näytetä.<br>
-            Kuuntele ja arvaa!
-        </div>
-
-        <div class="error" id="error">
-            Korttia ei löytynyt. Tarkista QR-koodi.
-        </div>
-
+    <div class="error" id="error">
+      Korttia ei löytynyt.<br>
+      Tarkista QR-koodin numero.
     </div>
 
     <div class="footer">
-        SCAN · LISTEN · GUESS · WIN
+      Skannaa kortti ja kuuntele kappale
     </div>
+  </main>
 
-</div>
+  <!-- Kappaleiden linkit ladataan tästä tiedostosta -->
+  <script src="tracks.js"></script>
 
-<script src="tracks.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
 
-<script>
-const params = new URLSearchParams(window.location.search);
-const id = params.get("id");
+    const track = typeof tracks !== "undefined"
+      ? tracks[id]
+      : null;
 
-const track = typeof tracks !== "undefined" ? tracks[id] : null;
+    const cardNumber = document.getElementById("cardNumber");
+    const playButton = document.getElementById("playButton");
+    const error = document.getElementById("error");
 
-if (track && track.appleMusic) {
-    document.getElementById("cardNumber").textContent =
-        "MUSIIKKIKORTTI #" + id;
-
-    document.getElementById("playButton").href =
-        track.appleMusic;
-} else {
-    document.getElementById("playButton").style.display = "none";
-    document.getElementById("error").style.display = "block";
-}
-</script>
-
+    if (track) {
+      cardNumber.textContent = "MUSIIKKIKORTTI #" + id;
+      playButton.href = track;
+      playButton.style.display = "inline-block";
+    } else {
+      cardNumber.style.display = "none";
+      error.style.display = "block";
+    }
+  </script>
 </body>
 </html>
+
