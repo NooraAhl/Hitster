@@ -1,8 +1,4 @@
-<?php
-// tracks.php
-// Biisien ID:t ja Apple Music -hakulinkit (Suomen katalogi).
-// Linkki avaa kyseisen kappaleen hakutulokset Apple Musicissa.
-return [
+const tracks = {
     "001" => "https://music.apple.com/fi/search?term=Mr.%20Brightside%20The%20Killers",
     "002" => "https://music.apple.com/fi/search?term=In%20the%20End%20Linkin%20Park",
     "003" => "https://music.apple.com/fi/search?term=Yellow%20Coldplay",
@@ -73,4 +69,4 @@ return [
     "0068" => "https://music.apple.com/fi/search?term=Umbrella%20Rihanna%20Jay%20Z",
     "0069" => "https://music.apple.com/fi/search?term=Maneater%20Nelly%20Furtado",
     "0070" => "https://music.apple.com/fi/search?term=Crazy%20in%20Love%20Beyonce%20Jay%20Z",
-];
+};
