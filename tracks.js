@@ -15,7 +15,7 @@ return [
     "0010" => "https://music.apple.com/fi/search?term=No%20Limit%202%20Unlimited",
     "0011" => "https://music.apple.com/fi/search?term=The%20Sign%20Ace%20of%20Base",
     "0012" => "https://music.apple.com/fi/search?term=Odota%20Aikakone",
-    "0013" => "https://music.apple.com/fi/search?term=Ik%C3%A4v%C3%A4%20lokakuu%20Hausmylly",
+    "0013" => "https://music.apple.com/fi/album/s%C3%A4-j%C3%A4%C3%A4t/1037900743?i=1037900744",
     "0014" => "https://music.apple.com/fi/search?term=Jos%20sulla%20on%20toinen%20Taikapeili",
     "0015" => "https://music.apple.com/fi/search?term=Murheellisten%20laulujen%20maa%20Eppu%20Normaali",
     "0016" => "https://music.apple.com/fi/search?term=Sandstorm%20Darude",
