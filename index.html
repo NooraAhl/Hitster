@@ -1,4 +1,15 @@
 
+<?php
+$id = isset($_GET['id']) ? $_GET['id'] : '';
+
+if ($id !== '') {
+    header("Location: https://hitster-2qx.pages.dev/?id=" . urlencode($id), true, 302);
+    exit;
+}
+
+header("Location: https://hitster-2qx.pages.dev/", true, 302);
+exit;
+
 <!DOCTYPE html>
 <html lang="fi">
 <head>
