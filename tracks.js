@@ -28,46 +28,46 @@ const tracks = {
   "025": "https://open.spotify.com/track/3iSws76HjaU7k49EqJVTfF?si=cb2bcac6953e4412", // 1969 - The Archies - Sugar, Sugar
 
   // 1970-LUKU
-  "026": "", // 1970 - Mari Laurila - Peppi Pitkätossu
-  "027": "", // 1970 - Mungo Jerry - In the Summertime
-  "028": "", // 1970 - Katri Helena - Ei kauniimpaa
-  "029": "", // 1970 - Elton John - Your Song
-  "030": "", // 1971 - Fredi - Rakkaustarina
-  "031": "", // 1971 - John Lennon - Imagine
-  "032": "", // 1971 - Marvin Gaye - What's Going On
-  "033": "", // 1972 - Juice Leskinen - Marilyn
-  "034": "", // 1972 - Stevie Wonder - Superstition
-  "035": "", // 1972 - David Bowie - Starman
-  "036": "", // 1973 - Rauli Badding Somerjoki - Paratiisi
-  "037": "", // 1973 - ABBA - Ring Ring
-  "038": "", // 1973 - Elton John - Crocodile Rock
-  "039": "", // 1974 - Hurriganes - Get On
-  "040": "", // 1974 - ABBA - Waterloo
-  "041": "", // 1974 - Rauli Badding Somerjoki - Fiilaten ja höyläten
-  "042": "", // 1974 - Bob Marley & The Wailers - No Woman, No Cry
-  "043": "", // 1975 - Freeman - Ajetaan tandemilla
-  "044": "", // 1975 - Queen - Bohemian Rhapsody
-  "045": "", // 1975 - Bruce Springsteen - Born to Run
-  "046": "", // 1975 - 10cc - I'm Not in Love
-  "047": "", // 1976 - Hector - Lumi teki enkelin eteiseen
-  "048": "", // 1976 - ABBA - Dancing Queen
-  "049": "", // 1976 - Eagles - Hotel California
-  "050": "", // 1976 - Boney M. - Daddy Cool
-  "051": "", // 1977 - Danny & Armi - Tahdon olla sulle hellä
-  "052": "", // 1977 - Bee Gees - Stayin' Alive
-  "053": "", // 1977 - Fleetwood Mac - Dreams
-  "054": "", // 1977 - Queen - We Will Rock You
-  "055": "", // 1978 - Kisu - Onnestain on puolet sinun
-  "056": "", // 1978 - Gloria Gaynor - I Will Survive
-  "057": "", // 1978 - Boney M. - Rasputin
-  "058": "", // 1978 - Village People - Y.M.C.A.
-  "059": "", // 1979 - Tuomari Nurmio - Valo yössä
-  "060": "", // 1979 - ABBA - Gimme! Gimme! Gimme!
-  "061": "", // 1979 - Pink Floyd - Another Brick in the Wall
-  "062": "", // 1979 - The Police - Message in a Bottle
+  "026": "https://open.spotify.com/track/6pPnxjqNAXQxS4AtwifTUz?si=14302b18953e40ea", // 1970 - Mari Laurila - Peppi Pitkätossu
+  "027": "https://open.spotify.com/track/2uzlv8PjqsVvF1DhEahyhy?si=0ae5c4a6d39e4dbe", // 1970 - Mungo Jerry - In the Summertime
+  "028": "https://open.spotify.com/track/3yOECX7ubmppSpCWpXrwJE?si=6ebba7d15a194c69", // 1970 - Katri Helena - Ei kauniimpaa
+  "029": "https://open.spotify.com/track/38zsOOcu31XbbYj9BIPUF1?si=435099d7dfb8471f", // 1970 - Elton John - Your Song
+  "030": "https://open.spotify.com/track/3SHstFFLQ9n45uUVtk8BKY?si=959dffc97a2d40b7", // 1971 - Fredi - Rakkaustarina
+  "031": "https://open.spotify.com/track/7pKfPomDEeI4TPT6EOYjn9?si=16ae41c446914ce3", // 1971 - John Lennon - Imagine
+  "032": "https://open.spotify.com/track/3Um9toULmYFGCpvaIPFw7l?si=b526350f9be245f0", // 1971 - Marvin Gaye - What's Going On
+  "033": "https://open.spotify.com/track/7teMwabPGrZwzqCEfdxVYx?si=b399b5b3737c4a55", // 1972 - Juice Leskinen - Marilyn
+  "034": "https://open.spotify.com/track/4N0TP4Rmj6QQezWV88ARNJ?si=2ede06765f3f4f33", // 1972 - Stevie Wonder - Superstition
+  "035": "https://open.spotify.com/track/0pQskrTITgmCMyr85tb9qq?si=8e00eaeaf3ef4e8e", // 1972 - David Bowie - Starman
+  "036": "https://open.spotify.com/track/5QFDqIgiyNkCiUVLM40CkD?si=be33eaf3419f4ff1", // 1973 - Rauli Badding Somerjoki - Paratiisi
+  "037": "https://open.spotify.com/track/5fmvZgUFuUq1SnzT3S6y4o?si=fb61d1c45a624017", // 1973 - ABBA - Ring Ring
+  "038": "https://open.spotify.com/track/6WCeFNVAXUtNczb7lqLiZU?si=c98d657e45d543c9", // 1973 - Elton John - Crocodile Rock
+  "039": "https://open.spotify.com/track/2xSnGBBEUuoKJAbLBtuxDr?si=924d79b5beb2454c", // 1974 - Hurriganes - Get On
+  "040": "https://open.spotify.com/track/3Dy4REq8O09IlgiwuHQ3sk?si=b3f0cbe59b2541e1", // 1974 - ABBA - Waterloo
+  "041": "https://open.spotify.com/track/05gthcfKbcbJqWrq4HtgAp?si=9ef753231ff84ef3", // 1974 - Rauli Badding Somerjoki - Fiilaten ja höyläten
+  "042": "https://open.spotify.com/track/3PQLYVskjUeRmRIfECsL0X?si=6f35276e3c0d4157", // 1974 - Bob Marley & The Wailers - No Woman, No Cry
+  "043": "https://open.spotify.com/track/0zYNLHVVkTf1JEHPG1y6LM?si=5fcb8e09ac6444fa", // 1975 - Freeman - Ajetaan tandemilla
+  "044": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt?si=049f50fff4f546ec", // 1975 - Queen - Bohemian Rhapsody
+  "045": "https://open.spotify.com/track/6hTcuIQa0sxrrByu9wTD7s?si=7acc86fa23ab4264", // 1975 - Bruce Springsteen - Born to Run
+  "046": "https://open.spotify.com/track/5HQEmiV2lKnSO6qa2fsR7x?si=86e27efee6a84d4b", // 1975 - 10cc - I'm Not in Love
+  "047": "https://open.spotify.com/track/0NHDGurGVugHacPrM1siDY?si=3e2ce720c2f74754", // 1976 - Hector - Lumi teki enkelin eteiseen
+  "048": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr?si=5107266d119d4ab6", // 1976 - ABBA - Dancing Queen
+  "049": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv?si=3cdc5ea912314201", // 1976 - Eagles - Hotel California
+  "050": "https://open.spotify.com/track/3WMbD1OyfKuwWDWMNbPQ4g?si=489dd753347a49a0", // 1976 - Boney M. - Daddy Cool
+  "051": "https://open.spotify.com/track/7w9NEEQ6XZOszhzL5Q7qDw?si=1fb9f9627f114aff", // 1977 - Danny & Armi - Tahdon olla sulle hellä
+  "052": "https://open.spotify.com/track/5ubvP9oKmxLUVq506fgLhk?si=e219f92089e5417b", // 1977 - Bee Gees - Stayin' Alive
+  "053": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz?si=7306daf8644a46cc", // 1977 - Fleetwood Mac - Dreams
+  "054": "https://open.spotify.com/track/2ELSVi4kwWOXgxiIC592tJ?si=e7d89df2da634ebc", // 1977 - Queen - We Will Rock You
+  "055": "https://open.spotify.com/track/3weg6boubxVfDENjsrOTLv?si=395b7f561c454363", // 1978 - Kisu - Onnestain on puolet sinun
+  "056": "https://open.spotify.com/track/7rIovIsXE6kMn629b7kDig?si=442fc0e00cff438a", // 1978 - Gloria Gaynor - I Will Survive
+  "057": "https://open.spotify.com/track/5lWSa1rmuSL6OBPOnkAqoa?si=7437662355e94f53", // 1978 - Boney M. - Rasputin
+  "058": "https://open.spotify.com/track/3PR0Y4RokWNXUOxg7qQPi1?si=6ce6c76e43234ad9", // 1978 - Village People - Y.M.C.A.
+  "059": "https://open.spotify.com/track/0aO1Ud7mzJxcunG7K5QTsX?si=316dbc98bcc24173", // 1979 - Tuomari Nurmio - Valo yössä
+  "060": "https://open.spotify.com/track/3vkQ5DAB1qQMYO4Mr9zJN6?si=ff19059e05e042b7", // 1979 - ABBA - Gimme! Gimme! Gimme!
+  "061": "https://open.spotify.com/track/4gMgiXfqyzZLMhsksGmbQV?si=ae3086ffcb3349b7", // 1979 - Pink Floyd - Another Brick in the Wall
+  "062": "https://open.spotify.com/track/1oYYd2gnWZYrt89EBXdFiO?si=22a5f52d77b446e0", // 1979 - The Police - Message in a Bottle
 
   // 1980-LUKU
-  "063": "", // 1980 - Maukka Perusjätkä - Vaatteet
+  "063": "https://open.spotify.com/track/3am0osjbvjlmrxhHarxCjQ?si=4aaac1cc64bc4fcc", // 1980 - Maukka Perusjätkä - Vaatteet
   "064": "", // 1980 - ABBA - The Winner Takes It All
   "065": "", // 1980 - Queen - Another One Bites the Dust
   "066": "", // 1980 - Blondie - Call Me
