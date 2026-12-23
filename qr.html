@@ -87,6 +87,11 @@
 
     const container = document.getElementById("qrcodes");
 
+    console.log("Tracks määrä:", Object.keys(tracks).length);
+    console.log("Tracks avaimet:", Object.keys(tracks));
+
+    console.log("QR-koodien luonti alkaa");
+
     Object.entries(tracks).forEach(([id, spotifyUrl]) => {
 
       const url = BASE_URL + "?id=" + id;
