@@ -1,27 +1,27 @@
 
 const tracks = {
   // 1960-LUKU
-  "001": "https://open.spotify.com/track/5Wrh3RUtj1UFo3tyq9UV93?si=7a8533bfcc2e4f15", // 1960 - Mauno Kuusisto - Kertokaa se hänelle
+  "001": "https://open.spotify.com/track/5Wrh3RUtj1UFo3tyq9UV93?si=7a8533bfcc2e4f15", // 1959 - Mauno Kuusisto - Kertokaa se hänelle
   "002": "https://open.spotify.com/track/1XunTmhOcj3xwh4b8P3isX?si=40cef5d2480941df", // 1960 - Elvis Presley - It's Now or Never
-  "003": "https://open.spotify.com/track/6kdJ3zRWLtsS4ecVbliyoc?si=45d47350fa5940c7", // 1961 - Ben E. King - Stand by Me
+  "003": "https://open.spotify.com/track/6kdJ3zRWLtsS4ecVbliyoc?si=45d47350fa5940c7", // 1962 - Ben E. King - Stand by Me
   "004": "https://open.spotify.com/track/5VtaSzYEoPXJ28Qpt4ftXv?si=c1682032b2f845ac", // 1962 - Marion Rung - Tipi-tii
   "005": "https://open.spotify.com/track/6tdnDoWo1FXA687BBUZmVx?si=675aff4a7a144792", // 1962 - Little Eva - The Loco-Motion
   "006": "https://open.spotify.com/track/2bzpIAIZiFwfFLztNamc6X?si=b320333519c84d02", // 1963 - The Sounds - Emma
-  "007": "https://open.spotify.com/track/4pbG9SUmWIvsROVLF0zF9s?si=7519b5bc8368430e", // 1963 - The Beatles - I Want to Hold Your Hand
+  "007": "https://open.spotify.com/track/4pbG9SUmWIvsROVLF0zF9s?si=7519b5bc8368430e", // 1964 - The Beatles - I Want to Hold Your Hand
   "008": "https://open.spotify.com/track/16u7VaQftmMu4ciA011z9X?si=3f27e12a47b8493e", // 1964 - Katri Helena - Puhelinlangat laulaa
-  "009": "https://open.spotify.com/track/52HAHV1j93s5B8GoTNI7DJ?si=712c59bfb6c34647", // 1964 - Roy Orbison - Oh, Pretty Woman
-  "010": "https://open.spotify.com/track/5LsGBUyedr5g5mGXgPNeW7?si=844d148c15ae447d", // 1965 - Danny - Vähän ennen kyyneleitä
+  "009": "https://open.spotify.com/track/52HAHV1j93s5B8GoTNI7DJ?si=712c59bfb6c34647", // 1956 - Roy Orbison - Oh, Pretty Woman
+  "010": "https://open.spotify.com/track/5LsGBUyedr5g5mGXgPNeW7?si=844d148c15ae447d", // 1966 - Danny - Vähän ennen kyyneleitä
   "011": "https://open.spotify.com/track/35thcN54eTXmPva6BF6WbM?si=4a20ac7f1ae3410f", // 1965 - The Rolling Stones - Satisfaction
   "012": "https://open.spotify.com/track/4E5rL7YL0hVUPqeMSpjEF2?si=2cb33e78e6e64fe2", // 1965 - The Beatles - Yesterday
-  "013": "https://open.spotify.com/track/6xrXgC6AEPnJMXpMhSmCHn?si=cbc1b0c824f24be9", // 1966 - Kirka - Hetki lyö
+  "013": "https://open.spotify.com/track/6xrXgC6AEPnJMXpMhSmCHn?si=cbc1b0c824f24be9", // 1967 - Kirka - Hetki lyö
   "014": "https://open.spotify.com/track/2PneNdtypG6XcgmWmGd9FI?si=8141f41250db4e4b", // 1966 - Nancy Sinatra - These Boots Are Made for Walkin'
   "015": "https://open.spotify.com/track/1ZEOIhSn6BKErV59bIgn76?si=24d03fbc3ae64355", // 1966 - The Mamas & The Papas - California Dreamin'
   "016": "https://open.spotify.com/track/7s25THrKz86DM225dOYwnr?si=2f3ae819fdb44bb2", // 1967 - Aretha Franklin - Respect
   "017": "https://open.spotify.com/track/0jvFkQfIcb7LgfvSGNiYVY?si=c83a2adeefc44b67", // 1967 - Martti Innanen - Elsa, kohtalon lapsi
   "018": "https://open.spotify.com/track/5uvosCdMlFdTXhoazkTI5R?si=5c2df2478ba64128", // 1967 - The Doors - Light My Fire
-  "019": "https://open.spotify.com/track/1cP1twnQz9e6zPXyV4BQzP?si=d75bf81561be4c15", // 1968 - Tapani Kansa - Delilah
+  "019": "https://open.spotify.com/track/1cP1twnQz9e6zPXyV4BQzP?si=d75bf81561be4c15", // 1969 - Tapani Kansa - Delilah
   "020": "https://open.spotify.com/track/1eT2CjXwFXNx6oY5ydvzKU?si=196bd96176284ab9", // 1968 - The Beatles - Hey Jude
-  "021": "https://open.spotify.com/track/29U7stRjqHU6rMiS8BfaI9?si=e8b7efc60ef64092", // 1968 - Louis Armstrong - What a Wonderful World
+  "021": "https://open.spotify.com/track/29U7stRjqHU6rMiS8BfaI9?si=e8b7efc60ef64092", // 1967 - Louis Armstrong - What a Wonderful World
   "022": "https://open.spotify.com/track/4kdNwCgcVrIVSnIpFdk5Se?si=ffa859d51ed24f69", // 1969 - Pasi Kaunisto - Koskaan et muuttua saa
   "023": "https://open.spotify.com/track/62AuGbAkt8Ox2IrFFb8GKV?si=6dc4210dcfe64dbc", // 1969 - Neil Diamond - Sweet Caroline
   "024": "https://open.spotify.com/track/6pxWv6GV35VGmcPf5dh6CH?si=c3b02bacb81048e4", // 1969 - Creedence Clearwater Revival - Proud Mary
@@ -35,21 +35,21 @@ const tracks = {
   "030": "https://open.spotify.com/track/3SHstFFLQ9n45uUVtk8BKY?si=959dffc97a2d40b7", // 1971 - Fredi - Rakkaustarina
   "031": "https://open.spotify.com/track/7pKfPomDEeI4TPT6EOYjn9?si=16ae41c446914ce3", // 1971 - John Lennon - Imagine
   "032": "https://open.spotify.com/track/3Um9toULmYFGCpvaIPFw7l?si=b526350f9be245f0", // 1971 - Marvin Gaye - What's Going On
-  "033": "https://open.spotify.com/track/7teMwabPGrZwzqCEfdxVYx?si=b399b5b3737c4a55", // 1972 - Juice Leskinen - Marilyn
+  "033": "https://open.spotify.com/track/7teMwabPGrZwzqCEfdxVYx?si=b399b5b3737c4a55", // 1974 - Juice Leskinen - Marilyn
   "034": "https://open.spotify.com/track/4N0TP4Rmj6QQezWV88ARNJ?si=2ede06765f3f4f33", // 1972 - Stevie Wonder - Superstition
   "035": "https://open.spotify.com/track/0pQskrTITgmCMyr85tb9qq?si=8e00eaeaf3ef4e8e", // 1972 - David Bowie - Starman
   "036": "https://open.spotify.com/track/5QFDqIgiyNkCiUVLM40CkD?si=be33eaf3419f4ff1", // 1973 - Rauli Badding Somerjoki - Paratiisi
   "037": "https://open.spotify.com/track/5fmvZgUFuUq1SnzT3S6y4o?si=fb61d1c45a624017", // 1973 - ABBA - Ring Ring
-  "038": "https://open.spotify.com/track/6WCeFNVAXUtNczb7lqLiZU?si=c98d657e45d543c9", // 1973 - Elton John - Crocodile Rock
+  "038": "https://open.spotify.com/track/6WCeFNVAXUtNczb7lqLiZU?si=c98d657e45d543c9", // 1972 - Elton John - Crocodile Rock
   "039": "https://open.spotify.com/track/2xSnGBBEUuoKJAbLBtuxDr?si=924d79b5beb2454c", // 1974 - Hurriganes - Get On
   "040": "https://open.spotify.com/track/3Dy4REq8O09IlgiwuHQ3sk?si=b3f0cbe59b2541e1", // 1974 - ABBA - Waterloo
-  "041": "https://open.spotify.com/track/05gthcfKbcbJqWrq4HtgAp?si=9ef753231ff84ef3", // 1974 - Rauli Badding Somerjoki - Fiilaten ja höyläten
+  "041": "https://open.spotify.com/track/05gthcfKbcbJqWrq4HtgAp?si=9ef753231ff84ef3", // 1973 - Rauli Badding Somerjoki - Fiilaten ja höyläten
   "042": "https://open.spotify.com/track/3PQLYVskjUeRmRIfECsL0X?si=6f35276e3c0d4157", // 1974 - Bob Marley & The Wailers - No Woman, No Cry
-  "043": "https://open.spotify.com/track/0zYNLHVVkTf1JEHPG1y6LM?si=5fcb8e09ac6444fa", // 1975 - Freeman - Ajetaan tandemilla
+  "043": "https://open.spotify.com/track/0zYNLHVVkTf1JEHPG1y6LM?si=5fcb8e09ac6444fa", // 1976 - Freeman - Ajetaan tandemilla
   "044": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt?si=049f50fff4f546ec", // 1975 - Queen - Bohemian Rhapsody
   "045": "https://open.spotify.com/track/6hTcuIQa0sxrrByu9wTD7s?si=7acc86fa23ab4264", // 1975 - Bruce Springsteen - Born to Run
   "046": "https://open.spotify.com/track/5HQEmiV2lKnSO6qa2fsR7x?si=86e27efee6a84d4b", // 1975 - 10cc - I'm Not in Love
-  "047": "https://open.spotify.com/track/0NHDGurGVugHacPrM1siDY?si=3e2ce720c2f74754", // 1976 - Hector - Lumi teki enkelin eteiseen
+  "047": "https://open.spotify.com/track/0NHDGurGVugHacPrM1siDY?si=3e2ce720c2f74754", // 1973 - Hector - Lumi teki enkelin eteiseen
   "048": "https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr?si=5107266d119d4ab6", // 1976 - ABBA - Dancing Queen
   "049": "https://open.spotify.com/track/40riOy7x9W7GXjyGp4pjAv?si=3cdc5ea912314201", // 1976 - Eagles - Hotel California
   "050": "https://open.spotify.com/track/3WMbD1OyfKuwWDWMNbPQ4g?si=489dd753347a49a0", // 1976 - Boney M. - Daddy Cool
@@ -57,7 +57,7 @@ const tracks = {
   "052": "https://open.spotify.com/track/5ubvP9oKmxLUVq506fgLhk?si=e219f92089e5417b", // 1977 - Bee Gees - Stayin' Alive
   "053": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz?si=7306daf8644a46cc", // 1977 - Fleetwood Mac - Dreams
   "054": "https://open.spotify.com/track/2ELSVi4kwWOXgxiIC592tJ?si=e7d89df2da634ebc", // 1977 - Queen - We Will Rock You
-  "055": "https://open.spotify.com/track/3weg6boubxVfDENjsrOTLv?si=395b7f561c454363", // 1978 - Kisu - Onnestain on puolet sinun
+  "055": "https://open.spotify.com/track/3weg6boubxVfDENjsrOTLv?si=395b7f561c454363", // 1977 - Kisu - Onnestain on puolet sinun
   "056": "https://open.spotify.com/track/7rIovIsXE6kMn629b7kDig?si=442fc0e00cff438a", // 1978 - Gloria Gaynor - I Will Survive
   "057": "https://open.spotify.com/track/5lWSa1rmuSL6OBPOnkAqoa?si=7437662355e94f53", // 1978 - Boney M. - Rasputin
   "058": "https://open.spotify.com/track/3PR0Y4RokWNXUOxg7qQPi1?si=6ce6c76e43234ad9", // 1978 - Village People - Y.M.C.A.
@@ -68,185 +68,185 @@ const tracks = {
 
   // 1980-LUKU
   "063": "https://open.spotify.com/track/3am0osjbvjlmrxhHarxCjQ?si=4aaac1cc64bc4fcc", // 1980 - Maukka Perusjätkä - Vaatteet
-  "064": "", // 1980 - ABBA - The Winner Takes It All
-  "065": "", // 1980 - Queen - Another One Bites the Dust
-  "066": "", // 1980 - Blondie - Call Me
-  "067": "", // 1981 - Leevi and the Leavings - Pohjois-Karjala
-  "068": "", // 1981 - Queen & David Bowie - Under Pressure
-  "069": "", // 1981 - Kim Carnes - Bette Davis Eyes
-  "070": "", // 1981 - Soft Cell - Tainted Love
-  "071": "", // 1982 - Juice Leskinen Grand Slam - Kaksoiselämää
-  "072": "", // 1982 - Michael Jackson - Billie Jean
-  "073": "", // 1982 - Toto - Africa
-  "074": "", // 1982 - Survivor - Eye of the Tiger
-  "075": "", // 1983 - Eppu Normaali - Murheellisten laulujen maa
-  "076": "", // 1983 - Eurythmics - Sweet Dreams
-  "077": "", // 1983 - Bonnie Tyler - Total Eclipse of the Heart
-  "078": "", // 1983 - The Police - Every Breath You Take
-  "079": "", // 1984 - Dingo - Autiotalo
-  "080": "", // 1984 - Wham! - Wake Me Up Before You Go-Go
-  "081": "", // 1984 - Madonna - Like a Virgin
-  "082": "", // 1984 - Prince - Purple Rain
-  "083": "", // 1984 - Tuula Amberla - Lulu
-  "084": "", // 1985 - Popeda - Kuuma kesä
-  "085": "", // 1985 - a-ha - Take On Me
-  "086": "", // 1985 - Europe - The Final Countdown
-  "087": "", // 1985 - Dire Straits - Money for Nothing
-  "088": "", // 1986 - Eppu Normaali - Vuonna 85
-  "089": "", // 1986 - Bon Jovi - Livin' on a Prayer
-  "090": "", // 1986 - Europe - Carrie
-  "091": "", // 1986 - Cyndi Lauper - True Colors
-  "092": "", // 1987 - Kirka - Surun pyyhit silmistäni
-  "093": "", // 1987 - Guns N' Roses - Sweet Child O' Mine
-  "094": "", // 1987 - Rick Astley - Never Gonna Give You Up
-  "095": "", // 1987 - Whitney Houston - I Wanna Dance with Somebody
-  "096": "", // 1988 - Leevi and the Leavings - Amalia
-  "097": "", // 1988 - Bobby McFerrin - Don't Worry, Be Happy
-  "098": "", // 1988 - Roxette - The Look
-  "099": "", // 1989 - Yö - Joutsenlaulu
-  "100": "", // 1989 - Madonna - Like a Prayer
-  "101": "", // 1989 - Kaoma - Lambada
+  "064": "https://open.spotify.com/track/3oEkrIfXfSh9zGnE7eBzSV?si=0bccd36b14364729", // 1980 - ABBA - The Winner Takes It All
+  "065": "https://open.spotify.com/track/1KPuohcXPmJYQfdyg9zKmR?si=8f3cae6e8fe34c96", // 1980 - Queen - Another One Bites the Dust
+  "066": "https://open.spotify.com/track/7HKxTNVlkHsfMLhigmhC0I?si=f1f6f46110d540c4", // 1980 - Blondie - Call Me
+  "067": "https://open.spotify.com/track/4Il5D5QEz5nwYObTTq2Zmx?si=3429bf081fb4466a", // 1981 - Leevi and the Leavings - Pohjois-Karjala
+  "068": "https://open.spotify.com/track/2nrG5UtAcqXbYttu7MXP1p?si=07f0972f8f2740f2", // 1981 - Queen & David Bowie - Under Pressure
+  "069": "https://open.spotify.com/track/0odIT9B9BvOCnXfS0e4lB5?si=76136971c575417f", // 1981 - Kim Carnes - Bette Davis Eyes
+  "070": "https://open.spotify.com/track/0cGG2EouYCEEC3xfa0tDFV?si=477d619bbdf8424b", // 1981 - Soft Cell - Tainted Love
+  "071": "https://open.spotify.com/track/3McJxYhEChjchzHxrGAIPi?si=4adc3a142f794d97", // 1982 - Juice Leskinen Grand Slam - Kaksoiselämää
+  "072": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj?si=36d07dc39b14440d", // 1982 - Michael Jackson - Billie Jean
+  "073": "https://open.spotify.com/track/2374M0fQpWi3dLnB54qaLX?si=d5260cd012aa4b5b", // 1982 - Toto - Africa
+  "074": "https://open.spotify.com/track/2HHtWyy5CgaQbC7XSoOb0e?si=58ff0f920af94b70", // 1982 - Survivor - Eye of the Tiger
+  "075": "https://open.spotify.com/track/1tD1z5KaELIMNyQyCNdDNi?si=f7c0b0b1b0214fd1", // 1983 - Eppu Normaali - Murheellisten laulujen maa
+  "076": "https://open.spotify.com/track/1TfqLAPs4K3s2rJMoCokcS?si=3591217f9e284a8c", // 1983 - Eurythmics - Sweet Dreams
+  "077": "https://open.spotify.com/track/7wuJGgpTNzbUyn26IOY6rj?si=521b52f172aa499c", // 1983 - Bonnie Tyler - Total Eclipse of the Heart
+  "078": "https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1?si=898cbdb9a5f94f95", // 1983 - The Police - Every Breath You Take
+  "079": "https://open.spotify.com/track/6gZiWkvxlNl6DSZkp58p4d?si=e3c3a65b0d204d3b", // 1984 - Dingo - Autiotalo
+  "080": "https://open.spotify.com/track/0ikz6tENMONtK6qGkOrU3c?si=5eed3b7448a04b03", // 1984 - Wham! - Wake Me Up Before You Go-Go
+  "081": "https://open.spotify.com/track/1ZPlNanZsJSPK5h9YZZFbZ?si=2c3e807e07e749ca", // 1984 - Madonna - Like a Virgin
+  "082": "https://open.spotify.com/track/1uvyZBs4IZYRebHIB1747m?si=54dacb8214954fd2", // 1984 - Prince - Purple Rain
+  "083": "https://open.spotify.com/track/5t5FRWb33aJzfBcvDcxO5e?si=9d4d94e14d354205", // 1984 - Tuula Amberla - Lulu
+  "084": "https://open.spotify.com/track/3nqyrh7jYfc07FKMjUX1yf?si=6ce47d36d9f5411a", // 1985 - Popeda - Kuuma kesä
+  "085": "https://open.spotify.com/track/2WfaOiMkCvy7F5fcp2zZ8L?si=645da33e5c224185", // 1985 - a-ha - Take On Me
+  "086": "https://open.spotify.com/track/3MrRksHupTVEQ7YbA0FsZK?si=cb7a1e975ee3445f", // 1985 - Europe - The Final Countdown
+  "087": "https://open.spotify.com/track/4nFNJmjfgBF7jwv2oBC45b?si=b4fc1c06ca15429c", // 1985 - Dire Straits - Money for Nothing
+  "088": "https://open.spotify.com/track/1vTvSRxlE3YBB7fnlwoi1n?si=adf33652f4a84f42", // 1986 - Eppu Normaali - Vuonna 85
+  "089": "https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF?si=2ab207de704a4390", // 1986 - Bon Jovi - Livin' on a Prayer
+  "090": "https://open.spotify.com/track/29wJiSQcze8HEmxkUQykyp?si=384f39c49e174882", // 1986 - Europe - Carrie
+  "091": "https://open.spotify.com/track/2A6yzRGMgSQCUapR2ptm6A?si=e8bd7182bfa24789", // 1986 - Cyndi Lauper - True Colors
+  "092": "https://open.spotify.com/track/5uheTR30TlwwbfMvb5gS9d?si=f1043b4c7b1b42f9", // 1987 - Kirka - Surun pyyhit silmistäni
+  "093": "https://open.spotify.com/track/7snQQk1zcKl8gZ92AnueZW?si=b9ed6da0156942b7", // 1987 - Guns N' Roses - Sweet Child O' Mine
+  "094": "https://open.spotify.com/track/4PTG3Z6ehGkBFwjybzWkR8?si=14de05dae40e4da4", // 1987 - Rick Astley - Never Gonna Give You Up
+  "095": "https://open.spotify.com/track/2tUBqZG2AbRi7Q0BIrVrEj?si=cefe6e9ee8a74688", // 1987 - Whitney Houston - I Wanna Dance with Somebody
+  "096": "https://open.spotify.com/track/3E1ajXfVndHQkqsZLlRhz5?si=857d06229c9a4fe5", // 1988 - Leevi and the Leavings - Amalia
+  "097": "https://open.spotify.com/track/5YbgcwHjQhdT1BYQ4rxWlD?si=1c9ce1b62c47432e", // 1988 - Bobby McFerrin - Don't Worry, Be Happy
+  "098": "https://open.spotify.com/track/4Ln6CP07DElm8ay1RxyYa9?si=073115e832f042fd", // 1988 - Roxette - The Look
+  "099": "https://open.spotify.com/track/182ZDAzcbyaKm6jIAzSP9a?si=e8e658c6851d42e8", // 1989 - Yö - Joutsenlaulu
+  "100": "https://open.spotify.com/track/2v7ywbUzCgcVohHaKUcacV?si=1dc223d3060d40e7", // 1989 - Madonna - Like a Prayer
+  "101": "https://open.spotify.com/track/6xepovPqjvrkEw9Y5AMmTm?si=c3c8700686304c36", // 1989 - Kaoma - Lambada
 
   // 1990-LUKU
-  "102": "", // 1990 - Eppu Normaali - Tahroja paperilla
-  "103": "", // 1990 - Sinéad O'Connor - Nothing Compares 2 U
-  "104": "", // 1990 - MC Hammer - U Can't Touch This
-  "105": "", // 1990 - Roxette - It Must Have Been Love
-  "106": "", // 1991 - Hausmylly - Se mustamies
-  "107": "", // 1991 - Nirvana - Smells Like Teen Spirit
-  "108": "", // 1991 - Bryan Adams - (Everything I Do) I Do It for You
-  "109": "", // 1991 - Roxette - Joyride
-  "110": "", // 1992 - Neon 2 - Polku
-  "111": "", // 1992 - Whitney Houston - I Will Always Love You
-  "112": "", // 1992 - Haddaway - What Is Love
-  "113": "", // 1992 - Dr. Alban - It's My Life
-  "114": "", // 1993 - Apulanta - Mato
-  "115": "", // 1993 - 4 Non Blondes - What's Up?
-  "116": "", // 1993 - Ace of Base - All That She Wants
-  "117": "", // 1994 - Apulanta - Teit meistä kauniin
-  "118": "", // 1994 - The Cranberries - Zombie
-  "119": "", // 1994 - Rednex - Cotton Eye Joe
-  "120": "", // 1994 - Green Day - Basket Case
-  "121": "", // 1995 - Raptori - Oi beibi
-  "122": "", // 1995 - Oasis - Wonderwall
-  "123": "", // 1995 - Los del Río - Macarena
-  "124": "", // 1995 - Coolio - Gangsta's Paradise
-  "125": "", // 1996 - Kaija Koo - Kuka keksi rakkauden
-  "126": "", // 1996 - Spice Girls - Wannabe
-  "127": "", // 1996 - No Doubt - Don't Speak
-  "128": "", // 1996 - Fugees - Killing Me Softly
-  "129": "", // 1997 - Aqua - Barbie Girl
-  "130": "", // 1997 - The Verve - Bitter Sweet Symphony
-  "131": "", // 1997 - Natalie Imbruglia - Torn
-  "132": "", // 1997 - Robbie Williams - Angels
-  "133": "", // 1998 - HIM - Join Me
-  "134": "", // 1998 - Cher - Believe
-  "135": "", // 1998 - Britney Spears - ...Baby One More Time
-  "136": "", // 1998 - Goo Goo Dolls - Iris
-  "137": "", // 1999 - Eiffel 65 - Blue (Da Ba Dee)
-  "138": "", // 1999 - Lou Bega - Mambo No. 5
-  "139": "", // 1999 - Ricky Martin - Livin' la Vida Loca
+  "102": "https://open.spotify.com/track/1rV8BXAA1yGPpPzsnP1iyP?si=29e6d06c61e64eda", // 1990 - Eppu Normaali - Tahroja paperilla
+  "103": "https://open.spotify.com/track/5GHY1DFWKz3Prg2V0Iodqo?si=6f19d5d8dd914834", // 1990 - Sinéad O'Connor - Nothing Compares 2 U
+  "104": "https://open.spotify.com/track/1B75hgRqe7A4fwee3g3Wmu?si=e9ed41c875764a00", // 1990 - MC Hammer - U Can't Touch This
+  "105": "https://open.spotify.com/track/6kvoHl80mfCVTv7XnZkjQn?si=2cf17a4aa0844d08", // 1990 - Roxette - It Must Have Been Love
+  "106": "https://open.spotify.com/track/1aGK0ORqyiarwJlgcShHbe?si=905fbeeb6c3f44e0", // 1991 - Hausmylly - Se mustamies
+  "107": "https://open.spotify.com/track/4CeeEOM32jQcH3eN9Q2dGj?si=b987bfbbd59d439e", // 1991 - Nirvana - Smells Like Teen Spirit
+  "108": "https://open.spotify.com/track/1Eb90nmqTrxylKFhcUzW8P?si=7a21eaa6f73342a6", // 1991 - Bryan Adams - (Everything I Do) I Do It for You
+  "109": "https://open.spotify.com/track/6gRrBRrtwSB9CYbHJx4MIe?si=6da8162aa5ff48f0", // 1991 - Roxette - Joyride
+  "110": "https://open.spotify.com/track/6TGzMB9MRv1naS8CkNrBgV?si=535b26efcdac4e1f", // 1992 - Neon 2 - Polku
+  "111": "https://open.spotify.com/track/4eHbdreAnSOrDDsFfc4Fpm?si=a30f80d90e384603", // 1992 - Whitney Houston - I Will Always Love You
+  "112": "https://open.spotify.com/track/7JkZ2hQdDonRURJjlMuh8q?si=c2ae405d2da043bb", // 1992 - Haddaway - What Is Love
+  "113": "https://open.spotify.com/track/4TOGkYS141L15SkVosAp7Z?si=449c9013dd0a4825", // 1992 - Dr. Alban - It's My Life
+  "114": "https://open.spotify.com/track/2ezM2p8avSWBALKO4dsHjZ?si=f215b72565ef418e", // 1997 - Apulanta - Mato
+  "115": "https://open.spotify.com/track/0jWgAnTrNZmOGmqgvHhZEm?si=83d590d33d6f463b", // 1993 - 4 Non Blondes - What's Up?
+  "116": "https://open.spotify.com/track/6kWJvPfC4DgUpRsXKNa9z9?si=353dfd09403d485b", // 1993 - Ace of Base - All That She Wants
+  "117": "https://open.spotify.com/track/5K29u3lxXogjm7MpHB658W?si=3ea800cf355b45ed", // 1999 - Apulanta - Teit meistä kauniin
+  "118": "https://open.spotify.com/track/49wOjOkS4pBK3PQnPnNYjb?si=a77853bbd28b4090", // 1994 - The Cranberries - Zombie
+  "119": "https://open.spotify.com/track/06hsdMbBxWGqBO0TV0Zrkf?si=a1611608cbe842e0", // 1994 - Rednex - Cotton Eye Joe
+  "120": "https://open.spotify.com/track/06hsdMbBxWGqBO0TV0Zrkf?si=2885c08dcc524dc5", // 1994 - Green Day - Basket Case
+  "121": "https://open.spotify.com/track/20zFzAp4lMAHfxCFlqMS5s?si=ee4c6fc5f4ae4295", // 1990 - Raptori - Oi beibi
+  "122": "https://open.spotify.com/track/1qPbGZqppFwLwcBC1JQ6Vr?si=591cd0c3b55a4b5f", // 1995 - Oasis - Wonderwall
+  "123": "https://open.spotify.com/track/6mhw2fEPH4fMF0wolNm96e?si=34534ee72d1047ca", // 1995 - Los del Río - Macarena
+  "124": "https://open.spotify.com/track/1DIXPcTDzTj8ZMHt3PDt8p?si=51e68bbb36d9402d", // 1995 - Coolio - Gangsta's Paradise
+  "125": "https://open.spotify.com/track/3MMNa6jeW8UhsxyD6xMZYQ?si=92355fcacc294f49", // 1996 - Kaija Koo - Kuka keksi rakkauden
+  "126": "https://open.spotify.com/track/7qpvLstF3L1UgyEDBV4pjx?si=1b03688eb3da4d03", // 1996 - Spice Girls - Wannabe
+  "127": "https://open.spotify.com/track/6urCAbunOQI4bLhmGpX7iS?si=7ef7b909bfa34c5e", // 1996 - No Doubt - Don't Speak
+  "128": "https://open.spotify.com/track/0Q0IVlqMV64kNLlwjPj0Hl?si=849c64aa8b644b9b", // 1996 - Fugees - Killing Me Softly
+  "129": "https://open.spotify.com/track/5ZrDlcxIDZyjOzHdYW1ydr?si=dbd527788a074e9d", // 1997 - Aqua - Barbie Girl
+  "130": "https://open.spotify.com/track/57iDDD9N9tTWe75x6qhStw?si=dc7cc0e87fbb42f6", // 1997 - The Verve - Bitter Sweet Symphony
+  "131": "https://open.spotify.com/track/1Jaah2tmN9Hv81A87KZ1MU?si=c6744588bd374b16", // 1997 - Natalie Imbruglia - Torn
+  "132": "https://open.spotify.com/track/1M2nd8jNUkkwrc1dgBPTJz?si=223e5cae2c234b14", // 1997 - Robbie Williams - Angels
+  "133": "https://open.spotify.com/track/2Y6k2RbPc83mh3C7mgIB37?si=a1eec05793da49e1", // 1998 - HIM - Join Me
+  "134": "https://open.spotify.com/track/2goLsvvODILDzeeiT4dAoR?si=a161b37a07d94a8b", // 1998 - Cher - Believe
+  "135": "https://open.spotify.com/track/3MjUtNVVq3C8Fn0MP3zhXa?si=45cf07dd7ded445a", // 1998 - Britney Spears - ...Baby One More Time
+  "136": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs?si=ea67cffc31f1444f", // 1998 - Goo Goo Dolls - Iris
+  "137": "https://open.spotify.com/track/7lMIJ4EFWRVoAIPDpeGyM3?si=a51cef8ada864d84", // 1999 - Eiffel 65 - Blue (Da Ba Dee)
+  "138": "https://open.spotify.com/track/6x4tKaOzfNJpEJHySoiJcs?si=3a845732fd91425f", // 1999 - Lou Bega - Mambo No. 5
+  "139": "https://open.spotify.com/track/0Ph6L4l8dYUuXFmb71Ajnd?si=cd6d05e7a4f34e9c", // 1999 - Ricky Martin - Livin' la Vida Loca
 
   // 2000-LUKU
-  "140": "", // 2000 - Anssi Kela - Milla
-  "141": "", // 2000 - Bon Jovi - It's My Life
-  "142": "", // 2000 - Coldplay - Yellow
-  "143": "", // 2000 - Daft Punk - One More Time
-  "144": "", // 2000 - Eminem - The Real Slim Shady
-  "145": "", // 2001 - The Rasmus - F-F-F-F-Falling
-  "146": "", // 2001 - Shakira - Whenever, Wherever
-  "147": "", // 2001 - Kylie Minogue - Can't Get You Out of My Head
-  "148": "", // 2001 - Train - Drops of Jupiter
-  "149": "", // 2002 - Eminem - Lose Yourself
-  "150": "", // 2002 - Nelly - Hot in Herre
-  "151": "", // 2002 - t.A.T.u. - All the Things She Said
-  "152": "", // 2003 - PMMP - Rusketusraidat
-  "153": "", // 2003 - Beyoncé - Crazy in Love
-  "154": "", // 2003 - The White Stripes - Seven Nation Army
-  "155": "", // 2003 - OutKast - Hey Ya!
-  "156": "", // 2004 - Nightwish - Nemo
-  "157": "", // 2004 - Usher - Yeah!
-  "158": "", // 2004 - O-Zone - Dragostea Din Tei
-  "159": "", // 2004 - Green Day - Boulevard of Broken Dreams
-  "160": "", // 2005 - James Blunt - You're Beautiful
-  "161": "", // 2005 - The Pussycat Dolls - Don't Cha
-  "162": "", // 2005 - Rihanna - Pon de Replay
-  "163": "", // 2006 - Poets of the Fall - Carnival of Rust
-  "164": "", // 2006 - Shakira - Hips Don't Lie
-  "165": "", // 2006 - Gnarls Barkley - Crazy
-  "166": "", // 2006 - Justin Timberlake - SexyBack
-  "167": "", // 2007 - Nightwish - Amaranth
-  "168": "", // 2007 - Rihanna - Umbrella
-  "169": "", // 2007 - Timbaland - The Way I Are
-  "170": "", // 2008 - Happoradio - Puhu äänellä jonka kuulen
-  "171": "", // 2008 - Katy Perry - I Kissed a Girl
-  "172": "", // 2008 - Beyoncé - Single Ladies
-  "173": "", // 2008 - Kings of Leon - Sex on Fire
-  "174": "", // 2009 - Lady Gaga - Poker Face
-  "175": "", // 2009 - The Black Eyed Peas - I Gotta Feeling
-  "176": "", // 2009 - Owl City - Fireflies
+  "140": "https://open.spotify.com/track/4T4MLg2T5EurJKEmFgRPdh?si=62b6aff8e1d84859", // 2000 - Anssi Kela - Milla
+  "141": "https://open.spotify.com/track/0v1XpBHnsbkCn7iJ9Ucr1l?si=aa985c21cc5c4329", // 2000 - Bon Jovi - It's My Life
+  "142": "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg?si=16eee54078f9401a", // 2000 - Coldplay - Yellow
+  "143": "https://open.spotify.com/track/0DiWol3AO6WpXZgp0goxAV?si=a9a1b271b16e4505", // 2000 - Daft Punk - One More Time
+  "144": "https://open.spotify.com/track/3yfqSUWxFvZELEM4PmlwIR?si=230d0254b61c47d1", // 2000 - Eminem - The Real Slim Shady
+  "145": "https://open.spotify.com/track/1iDLkwEww9vih5SNjvu6Sl?si=433ea7d462164f93", // 2001 - The Rasmus - F-F-F-F-Falling
+  "146": "https://open.spotify.com/track/2lnzGkdtDj5mtlcOW2yRtG?si=4abeb949529e468a", // 2001 - Shakira - Whenever, Wherever
+  "147": "https://open.spotify.com/track/3E7ZwUMJFqpsDOJzEkBrQ7?si=1348017d45a44074", // 2001 - Kylie Minogue - Can't Get You Out of My Head
+  "148": "https://open.spotify.com/track/2hKdd3qO7cWr2Jo0Bcs0MA?si=2e6b13fe5b6c42fa", // 2001 - Train - Drops of Jupiter
+  "149": "https://open.spotify.com/track/5Z01UMMf7V1o0MzF86s6WJ?si=fe7aebec6e63496b", // 2002 - Eminem - Lose Yourself
+  "150": "https://open.spotify.com/track/04KTF78FFg8sOHC1BADqbY?si=2bc99645493843ec", // 2002 - Nelly - Hot in Herre
+  "151": "https://open.spotify.com/track/4bJygwUKrRgq1stlNXcgMg?si=c5b95928cd6947d0", // 2002 - t.A.T.u. - All the Things She Said
+  "152": "https://open.spotify.com/track/1CWByPTazwEnqfeC9FfdxA?si=4ea40392542f4c52", // 2003 - PMMP - Rusketusraidat
+  "153": "https://open.spotify.com/track/5IVuqXILoxVWvWEPm82Jxr?si=cc6ae5b094a64a03", // 2003 - Beyoncé - Crazy in Love
+  "154": "https://open.spotify.com/track/3dPQuX8Gs42Y7b454ybpMR?si=240e9ad7549549c1", // 2003 - The White Stripes - Seven Nation Army
+  "155": "https://open.spotify.com/track/2PpruBYCo4H7WOBJ7Q2EwM?si=97c3399f88c3400c", // 2003 - OutKast - Hey Ya!
+  "156": "https://open.spotify.com/track/1RNwniZkJqdw9LMkkyynjx?si=241bfb1fd975445a", // 2004 - Nightwish - Nemo
+  "157": "https://open.spotify.com/track/5rb9QrpfcKFHM1EUbSIurX?si=baafb6492bf348cb", // 2004 - Usher - Yeah!
+  "158": "https://open.spotify.com/track/52Zr0sinhWTCRrQhRRY4EP?si=68dbf3c03e594f51", // 2004 - O-Zone - Dragostea Din Tei
+  "159": "https://open.spotify.com/track/1hwJKpe0BPUsq6UUrwBWTw?si=a97cb95fcf9f4556", // 2004 - Green Day - Boulevard of Broken Dreams
+  "160": "https://open.spotify.com/track/0vg4WnUWvze6pBOJDTq99k?si=513cf902a9f44e3a", // 2005 - James Blunt - You're Beautiful
+  "161": "https://open.spotify.com/track/0BxfFnk0YzONqvmrkO0QrB?si=d181281a76fc4aa4", // 2005 - The Pussycat Dolls - Don't Cha
+  "162": "https://open.spotify.com/track/4TsmezEQVSZNNPv5RJ65Ov?si=459a84a0ba054c46", // 2005 - Rihanna - Pon de Replay
+  "163": "https://open.spotify.com/track/2DtPEKs3Pj7E06EoWW4vw8?si=46ab02aef5244856", // 2006 - Poets of the Fall - Carnival of Rust
+  "164": "https://open.spotify.com/track/3d0WouFnFmr0K3kjeza3fF?si=7134fc3d9606445f", // 2006 - Shakira - Hips Don't Lie
+  "165": "https://open.spotify.com/track/1vxw6aYJls2oq3gW0DujAo?si=516493de0f1e4b05", // 2006 - Gnarls Barkley - Crazy
+  "166": "https://open.spotify.com/track/0O45fw2L5vsWpdsOdXwNAR?si=52bc8432c3234579", // 2006 - Justin Timberlake - SexyBack
+  "167": "https://open.spotify.com/track/1inqHSX0fdCURjwhQ4dw3K?si=3f4fb662b5684c78", // 2007 - Nightwish - Amaranth
+  "168": "https://open.spotify.com/track/49FYlytm3dAAraYgpoJZux?si=e7df156c918243f6", // 2007 - Rihanna - Umbrella
+  "169": "https://open.spotify.com/track/2bLqfJjuC5syrsgDsZfGmn?si=86824d31692247b7", // 2007 - Timbaland - The Way I Are
+  "170": "https://open.spotify.com/track/28ww5AUl4MVUfw4C1xlFBk?si=e15ff19712f047de", // 2008 - Happoradio - Puhu äänellä jonka kuulen
+  "171": "https://open.spotify.com/track/14iN3o8ptQ8cFVZTEmyQRV?si=b49100e2fae54c0c", // 2008 - Katy Perry - I Kissed a Girl
+  "172": "https://open.spotify.com/track/5R9a4t5t5O0IsznsrKPVro?si=dacc9b3be9e442d9", // 2008 - Beyoncé - Single Ladies
+  "173": "https://open.spotify.com/track/0ntQJM78wzOLVeCUAW7Y45?si=5819cd559c2e4d8f", // 2008 - Kings of Leon - Sex on Fire
+  "174": "https://open.spotify.com/track/1QV6tiMFM6fSOKOGLMHYYg?si=569c781bc32a4634", // 2009 - Lady Gaga - Poker Face
+  "175": "https://open.spotify.com/track/4kLLWz7srcuLKA7Et40PQR?si=517e37552faf493c", // 2009 - The Black Eyed Peas - I Gotta Feeling
+  "176": "https://open.spotify.com/track/3DamFFqW32WihKkTVlwTYQ?si=afdeff2d47af4f09", // 2009 - Owl City - Fireflies
 
   // 2010-LUKU
-  "177": "", // 2010 - Jenni Vartiainen - Missä muruseni on
-  "178": "", // 2010 - Shakira - Waka Waka
-  "179": "", // 2010 - Rihanna - Only Girl (In the World)
-  "180": "", // 2010 - Katy Perry - Firework
-  "181": "", // 2011 - Poju - Poika (saunoo)
-  "182": "", // 2011 - Adele - Rolling in the Deep
-  "183": "", // 2011 - LMFAO - Party Rock Anthem
-  "184": "", // 2011 - Gotye - Somebody That I Used to Know
-  "185": "", // 2012 - JVG - Kran Turismo
-  "186": "", // 2012 - PSY - Gangnam Style
-  "187": "", // 2012 - Carly Rae Jepsen - Call Me Maybe
-  "188": "", // 2012 - Loreen - Euphoria
-  "189": "", // 2013 - Cheek - Timantit on ikuisia
-  "190": "", // 2013 - Avicii - Wake Me Up
-  "191": "", // 2013 - Daft Punk - Get Lucky
-  "192": "", // 2013 - Robin Thicke - Blurred Lines
-  "193": "", // 2014 - Haloo Helsinki! - Beibi
-  "194": "", // 2014 - Pharrell Williams - Happy
-  "195": "", // 2014 - Mark Ronson ft. Bruno Mars - Uptown Funk
-  "196": "", // 2014 - Sia - Chandelier
-  "197": "", // 2015 - Sanni - 2080-luvulla
-  "198": "", // 2015 - Justin Bieber - Sorry
-  "199": "", // 2015 - Adele - Hello
-  "200": "", // 2015 - Major Lazer - Lean On
-  "201": "", // 2016 - JVG - Hehkuu
-  "202": "", // 2016 - Justin Timberlake - Can't Stop the Feeling!
-  "203": "", // 2016 - The Chainsmokers ft. Halsey - Closer
-  "204": "", // 2016 - Sia - Cheap Thrills
-  "205": "", // 2017 - Reino Nordin - Antaudun
-  "206": "", // 2017 - Luis Fonsi ft. Daddy Yankee - Despacito
-  "207": "", // 2017 - Ed Sheeran - Shape of You
-  "208": "", // 2017 - Dua Lipa - New Rules
-  "209": "", // 2018 - Teflon Brothers - Hubba Bubba
-  "210": "", // 2018 - Lady Gaga & Bradley Cooper - Shallow
-  "211": "", // 2018 - Ava Max - Sweet but Psycho
-  "212": "", // 2019 - JVG - Ikuinen vappu
-  "213": "", // 2019 - Tones and I - Dance Monkey
-  "214": "", // 2019 - Billie Eilish - Bad Guy
-  "215": "", // 2019 - Lewis Capaldi - Someone You Loved
+  "177": "https://open.spotify.com/track/3tjJyUaaqTIXY7am2mF855?si=c96606b094374625", // 2010 - Jenni Vartiainen - Missä muruseni on
+  "178": "https://open.spotify.com/track/6bNB5gxFX6Q87DbQWb8OWZ?si=9d04bacb61e841ac", // 2010 - Shakira - Waka Waka
+  "179": "https://open.spotify.com/track/0AH6WMe3OlAlUb5miXt2FQ?si=2ab071e74a214337", // 2010 - Rihanna - Only Girl (In the World)
+  "180": "https://open.spotify.com/track/1mXuMM6zjPgjL4asbBsgnt?si=474d560a6d8542b4", // 2010 - Katy Perry - Firework
+  "181": "https://open.spotify.com/track/59fQU6unNBqQO4vASB5pVj?si=6c9d5bbfcdbe4c0d", // 2011 - Poju - Poika (saunoo)
+  "182": "https://open.spotify.com/track/4OSBTYWVwsQhGLF9NHvIbR?si=236d6f2e64fa4ea1", // 2011 - Adele - Rolling in the Deep
+  "183": "https://open.spotify.com/track/7mitXLIMCflkhZiD34uEQI?si=3f388a1f2e244fec", // 2011 - LMFAO - Party Rock Anthem
+  "184": "https://open.spotify.com/track/1qDrWA6lyx8cLECdZE7TV7?si=824d37b2c2a24ed5", // 2011 - Gotye - Somebody That I Used to Know
+  "185": "https://open.spotify.com/track/2AdhIZdTeCulvMd9DVOVZ5?si=bf88ee809e6041e2", // 2012 - JVG - Kran Turismo
+  "186": "https://open.spotify.com/track/03UrZgTINDqvnUMbbIMhql?si=05bd1b71863a4d7d", // 2012 - PSY - Gangnam Style
+  "187": "https://open.spotify.com/track/20I6sIOMTCkB6w7ryavxtO?si=1978d17224ed4c82", // 2012 - Carly Rae Jepsen - Call Me Maybe
+  "188": "https://open.spotify.com/track/2knr7ikPt4l7bk92qS4ZXW?si=0921fcf789604175", // 2012 - Loreen - Euphoria
+  "189": "https://open.spotify.com/track/75HSEPVrIktCL18EmpN2hH?si=aaf11c58c2984639", // 2013 - Cheek - Timantit on ikuisia
+  "190": "https://open.spotify.com/track/0nrRP2bk19rLc0orkWPQk2?si=2ce76970a3b14af2", // 2013 - Avicii - Wake Me Up
+  "191": "https://open.spotify.com/track/2Foc5Q5nqNiosCNqttzHof?si=94a3f1c76c6144b7", // 2013 - Daft Punk - Get Lucky
+  "192": "https://open.spotify.com/track/0n4bITAu0Y0nigrz3MFJMb?si=ce8beea769db4581", // 2013 - Robin Thicke - Blurred Lines
+  "193": "https://open.spotify.com/track/4zD8z85QgLsmM7vbnkTMCb?si=9bdc23db21074576", // 2014 - Haloo Helsinki! - Beibi
+  "194": "https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH?si=ff25e7f085b047e7", // 2014 - Pharrell Williams - Happy
+  "195": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS?si=fe4d08c4a1b64f5b", // 2014 - Mark Ronson ft. Bruno Mars - Uptown Funk
+  "196": "https://open.spotify.com/track/4VrWlk8IQxevMvERoX08iC?si=d906ad50305a4eeb", // 2014 - Sia - Chandelier
+  "197": "https://open.spotify.com/track/6QgeUZRKSrOUR6HphHcBG3?si=0ac4179a6987463a", // 2015 - Sanni - 2080-luvulla
+  "198": "https://open.spotify.com/track/09CtPGIpYB4BrO8qb1RGsF?si=432c24add499423a", // 2015 - Justin Bieber - Sorry
+  "199": "https://open.spotify.com/track/1Yk0cQdMLx5RzzFTYwmuld?si=7598d7c8ac9045ba", // 2015 - Adele - Hello
+  "200": "https://open.spotify.com/track/4UKJUbcuStnnxLeJmVJsSc?si=0e70fd78cee247e5", // 2015 - Major Lazer - Lean On
+  "201": "https://open.spotify.com/track/6tWsQ6m7PTW3WBJMvgXIyq?si=7e11b364c0b9414c", // 2016 - JVG - Hehkuu
+  "202": "https://open.spotify.com/track/6JV2JOEocMgcZxYSZelKcc?si=8cf11e63b8be49db", // 2016 - Justin Timberlake - Can't Stop the Feeling!
+  "203": "https://open.spotify.com/playlist/4KFaVGhrL0L1vX6sXlZUwl?si=6c74feac950d4d2a", // 2016 - The Chainsmokers ft. Halsey - Closer
+  "204": "https://open.spotify.com/track/27SdWb2rFzO6GWiYDBTD9j?si=4a4eac7a07b0490c", // 2016 - Sia - Cheap Thrills
+  "205": "https://open.spotify.com/track/2hG7tBFHD0J0DD915n8j2z?si=c2452e9867d04991", // 2017 - Reino Nordin - Antaudun
+  "206": "https://open.spotify.com/track/7CUYHcu0RnbOnMz4RuN07w?si=48aad635a206402d", // 2017 - Luis Fonsi ft. Daddy Yankee - Despacito
+  "207": "https://open.spotify.com/track/7CUYHcu0RnbOnMz4RuN07w?si=48aad635a206402d", // 2017 - Ed Sheeran - Shape of You
+  "208": "https://open.spotify.com/track/2ekn2ttSfGqwhhate0LSR0?si=82b6875dd38b4e1d", // 2017 - Dua Lipa - New Rules
+  "209": "https://open.spotify.com/track/1XjMCUz7uwqZ1gdvbbyKtq?si=e4c103ffaff74cb5", // 2018 - Teflon Brothers - Hubba Bubba
+  "210": "https://open.spotify.com/track/2VxeLyX666F8uXCJ0dZF8B?si=ba2735efc8a94863", // 2018 - Lady Gaga & Bradley Cooper - Shallow
+  "211": "https://open.spotify.com/track/7DnAm9FOTWE3cUvso43HhI?si=c7e987c6f5e2442b", // 2018 - Ava Max - Sweet but Psycho
+  "212": "https://open.spotify.com/track/4ycKgmGOtvuJZVPyvBpVVU?si=584b4889c5504b39", // 2019 - JVG - Ikuinen vappu
+  "213": "https://open.spotify.com/track/2XU0oxnq2qxCpomAAuJY8K?si=b91ea484eca84799", // 2019 - Tones and I - Dance Monkey
+  "214": "https://open.spotify.com/track/2Fxmhks0bxGSBdJ92vM42m?si=723a2da4e9c2489c", // 2019 - Billie Eilish - Bad Guy
+  "215": "https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf?si=d7b1cfb493fe419f", // 2019 - Lewis Capaldi - Someone You Loved
 
   // 2020-LUKU
-  "216": "", // 2020 - BESS - Ram pam pam
-  "217": "", // 2020 - The Weeknd - Blinding Lights
-  "218": "", // 2020 - Dua Lipa - Don't Start Now
-  "219": "", // 2020 - BTS - Dynamite
-  "220": "", // 2021 - Blind Channel - Dark Side
-  "221": "", // 2021 - Ed Sheeran - Bad Habits
-  "222": "", // 2021 - The Kid LAROI & Justin Bieber - Stay
-  "223": "", // 2022 - KUUMAA - Ylivoimainen
-  "224": "", // 2022 - Harry Styles - As It Was
-  "225": "", // 2022 - Taylor Swift - Anti-Hero
-  "226": "", // 2023 - Käärijä - Cha Cha Cha
-  "227": "", // 2023 - Miley Cyrus - Flowers
-  "228": "", // 2023 - Dua Lipa - Dance the Night
-  "229": "", // 2024 - Erika Vikman - Ruoska
-  "230": "", // 2024 - Sabrina Carpenter - Espresso
-  "231": "", // 2024 - Billie Eilish - Birds of a Feather
-  "232": "", // 2024 - ROSÉ & Bruno Mars - APT.
-  "233": "", // 2025 - Erika Vikman - Ich komme
-  "234": "", // 2025 - Lady Gaga - Abracadabra
-  "235": "", // 2025 - Alex Warren - Ordinary
+  "216": "https://open.spotify.com/track/55qPuI6NekVyNPM6kh5DN4?si=2f87a2bf45a94360", // 2020 - BESS - Ram pam pam
+  "217": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b?si=0ac85f3f62a14778", // 2020 - The Weeknd - Blinding Lights
+  "218": "https://open.spotify.com/track/3PfIrDoz19wz7qK7tYeu62?si=a859ac3e4a344017", // 2020 - Dua Lipa - Don't Start Now
+  "219": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW?si=57ac1a4eb4654c41", // 2020 - BTS - Dynamite
+  "220": "https://open.spotify.com/track/3Go7ZJLvNfG5JvcSU9etnz?si=2999f1e1336a41a1", // 2021 - Blind Channel - Dark Side
+  "221": "https://open.spotify.com/track/7vrKEP66NdiQDPryPG6olO?si=089cce44c6cf4209", // 2021 - Ed Sheeran - Bad Habits
+  "222": "https://open.spotify.com/track/5HCyWlXZPP0y6Gqq8TgA20?si=e9f5b7ba0c8b4444", // 2021 - The Kid LAROI & Justin Bieber - Stay
+  "223": "https://open.spotify.com/track/4TXoHT9YxXfczvs2ccf5MK?si=58d32bd6204b41ab", // 2022 - KUUMAA - Ylivoimainen
+  "224": "https://open.spotify.com/track/4Dvkj6JhhA12EX05fT7y2e?si=21ce03a3157943d9", // 2022 - Harry Styles - As It Was
+  "225": "https://open.spotify.com/track/2oWpe2L8ypC080BxpDVuTY?si=0934caf15a8b4ca4", // 2022 - Taylor Swift - Anti-Hero
+  "226": "https://open.spotify.com/track/5RX8T3EoTuXcybAxe6oPAw?si=79ccf8453bda4a73", // 2023 - Käärijä - Cha Cha Cha
+  "227": "https://open.spotify.com/track/7DSAEUvxU8FajXtRloy8M0?si=7a5d29c91e944818", // 2023 - Miley Cyrus - Flowers
+  "228": "https://open.spotify.com/track/11C4y2Yz1XbHmaQwO06s9f?si=364db76529134bc0", // 2023 - Dua Lipa - Dance the Night
+  "229": "https://open.spotify.com/track/0OEVuOZ2ewo4eS8t5wRPhK?si=c1659a911d234930", // 2024 - Erika Vikman - Ruoska
+  "230": "https://open.spotify.com/track/2qSkIjg1o9h3YT9RAgYN75?si=dc2eeb7d041f4e8b", // 2024 - Sabrina Carpenter - Espresso
+  "231": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB?si=54a699967a0f46e2", // 2024 - Billie Eilish - Birds of a Feather
+  "232": "https://open.spotify.com/track/4wJ5Qq0jBN4ajy7ouZIV1c?si=928515a53ec44d9f", // 2024 - ROSÉ & Bruno Mars - APT.
+  "233": "https://open.spotify.com/track/4N84bVnNycTXiuoKZFEXrD?si=bdd018989f5a44db", // 2021 - Portion Boys – Vauhti kiihtyy
+  "234": "https://open.spotify.com/track/2LHNTC9QZxsL3nWpt8iaSR?si=3b46a7976e1e4e6e", // 2025 - Lady Gaga - Abracadabra
+  "235": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe?si=14ee14e7d95f4104", // 2025 - Alex Warren - Ordinary
 };
 
