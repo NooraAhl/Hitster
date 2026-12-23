@@ -1,4 +1,4 @@
-```html
+html
 <!DOCTYPE html>
 <html lang="fi">
 <head>
@@ -136,9 +136,12 @@
         return;
       }
 
-      const entries = Object.entries(tracks).sort((a, b) =>
-      a[0].localeCompare(b[0], undefined, { numeric: true })
-        );
+      const entries = Object.entries(tracks).sort((a, b) => {
+    const idA = parseInt(a[0], 10);
+    const idB = parseInt(b[0], 10);
+
+    return idA - idB;
+});
 
       console.log("Tracks määrä:", entries.length);
 
