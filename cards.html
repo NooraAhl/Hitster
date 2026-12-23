@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hitster QR-kortit</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    #cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid black;
+      padding: 15px;
+      text-align: center;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      font-size: 16px;
+    }
+
+    @media print {
+      button {
+        display: none;
+      }
+
+      #cards {
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hitster – QR-kortit</h1>
+  <button onclick="window.print()">TULOSTA KORTIT</button>
+
+  <div id="cards"></div>
+
+  <script src="tracks.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    // VAIHDA TÄHÄN OMA JULKINEN VERKKO-OSOITTEESI
+    const BASE_URL = "https://OMA-SIVUSTO.fi";
+
+    const container = document.getElementById("cards");
+
+    Object.entries(tracks).forEach(([id, spotifyUrl]) => {
+
+      const card = document.createElement("div");
+      card.className = "card";
+
+      card.innerHTML = `
+        <h3>HITSTER</h3>
+        <div id="qr-${id}"></div>
+        <p>Kortti ${id}</p>
+      `;
+
+      container.appendChild(card);
+
+      new QRCode(document.getElementById("qr-" + id), {
+        text: BASE_URL + "/play.html?id=" + id,
+        width: 180,
+        height: 180
+      });
+
+    });
+  </script>
+
+</body>
+</html>
