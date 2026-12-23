@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hitster – QR-korttien tulostus</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eee;
+      margin: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 14px 30px;
+      background: #1ed760;
+      border: none;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      margin: 15px;
+    }
+
+    #cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ccc;
+      padding: 15px 8px;
+      min-height: 190px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      font-weight: bold;
+    }
+
+    @media print {
+      body {
+        background: white;
+        margin: 5mm;
+      }
+
+      button, .instructions {
+        display: none;
+      }
+
+      #cards {
+        gap: 5mm;
+      }
+
+      .card {
+        border: 1px solid #999;
+      }
+    }
+
+    @media (max-width: 600px) {
+      #cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>HITSTER QR-KORTIT</h1>
+
+  <p class="instructions">
+    Kaikki kappaleiden QR-koodit generoidaan automaattisesti.
+  </p>
+
+  <button onclick="window.print()">
+    TULOSTA KORTIT
+  </button>
+
+  <div id="cards"></div>
+
+  <script src="tracks.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    const BASE_URL = "https://hitster-2qx.pages.dev/";
+
+    const container = document.getElementById("cards");
+
+    Object.entries(tracks).forEach(([id, url]) => {
+
+      const card = document.createElement("div");
+      card.className = "card";
+
+      const title = document.createElement("h3");
+      title.textContent = "HITSTER";
+
+      const qr = document.createElement("div");
+
+      const number = document.createElement("p");
+      number.textContent = "Kortti #" + id;
+
+      card.appendChild(title);
+      card.appendChild(qr);
+      card.appendChild(number);
+
+      container.appendChild(card);
+
+      new QRCode(qr, {
+        text: BASE_URL + "?id=" + id,
+        width: 140,
+        height: 140,
+        correctLevel: QRCode.CorrectLevel.H
+      });
+
+    });
+  </script>
+
+</body>
+</html>
