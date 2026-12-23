@@ -3,83 +3,66 @@
 <html lang="fi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hitster – QR-korttien tulostus</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hitster QR Generator</title>
 
   <style>
     body {
+      background: #111;
+      color: white;
       font-family: Arial, sans-serif;
-      background: #eee;
-      margin: 20px;
       text-align: center;
+      padding: 20px;
     }
 
     h1 {
-      margin-bottom: 10px;
+      margin-bottom: 30px;
+    }
+
+    #qrcodes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .qr-card {
+      background: white;
+      color: black;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    .qr-card canvas,
+    .qr-card img {
+      display: block;
+      margin: auto;
     }
 
     button {
-      padding: 14px 30px;
       background: #1ed760;
       border: none;
+      padding: 12px 20px;
       border-radius: 30px;
-      font-size: 18px;
       font-weight: bold;
       cursor: pointer;
-      margin: 15px;
-    }
-
-    #cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      max-width: 900px;
-      margin: 20px auto;
-    }
-
-    .card {
-      background: white;
-      border: 1px solid #ccc;
-      padding: 15px 8px;
-      min-height: 190px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      break-inside: avoid;
-    }
-
-    .card h3 {
-      margin: 0 0 10px;
-    }
-
-    .card p {
-      margin: 8px 0 0;
-      font-weight: bold;
+      margin-top: 10px;
     }
 
     @media print {
       body {
         background: white;
-        margin: 5mm;
+        color: black;
       }
 
-      button, .instructions {
+      button {
         display: none;
       }
 
-      #cards {
-        gap: 5mm;
-      }
-
-      .card {
-        border: 1px solid #999;
-      }
-    }
-
-    @media (max-width: 600px) {
-      #cards {
-        grid-template-columns: repeat(2, 1fr);
+      .qr-card {
+        border: 1px solid #ccc;
+        break-inside: avoid;
       }
     }
   </style>
@@ -87,52 +70,64 @@
 
 <body>
 
-  <h1>HITSTER QR-KORTIT</h1>
+  <h1>HITSTER QR GENERATOR</h1>
 
-  <p class="instructions">
-    Kaikki kappaleiden QR-koodit generoidaan automaattisesti.
-  </p>
+  <button onclick="window.print()">TULOSTA KAIKKI QR-KOODIT</button>
 
-  <button onclick="window.print()">
-    TULOSTA KORTIT
-  </button>
+  <div id="qrcodes"></div>
 
-  <div id="cards"></div>
-
+  <!-- Kappaleiden tietokanta -->
   <script src="tracks.js"></script>
 
+  <!-- QR-koodikirjasto -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
   <script>
     const BASE_URL = "https://hitster-2qx.pages.dev/";
 
-    const container = document.getElementById("cards");
+    const container = document.getElementById("qrcodes");
 
-    Object.entries(tracks).forEach(([id, url]) => {
+    Object.entries(tracks).forEach(([id, spotifyUrl]) => {
+
+      const url = BASE_URL + "?id=" + id;
 
       const card = document.createElement("div");
-      card.className = "card";
+      card.className = "qr-card";
 
       const title = document.createElement("h3");
-      title.textContent = "HITSTER";
+      title.textContent = "HITSTER #" + id;
 
       const qr = document.createElement("div");
 
-      const number = document.createElement("p");
-      number.textContent = "Kortti #" + id;
+      const download = document.createElement("button");
+      download.textContent = "LATAA QR-KOODI";
 
       card.appendChild(title);
       card.appendChild(qr);
-      card.appendChild(number);
+      card.appendChild(download);
 
       container.appendChild(card);
 
       new QRCode(qr, {
-        text: BASE_URL + "?id=" + id,
-        width: 140,
-        height: 140,
+        text: url,
+        width: 200,
+        height: 200,
         correctLevel: QRCode.CorrectLevel.H
       });
+
+      download.onclick = function() {
+        const canvas = qr.querySelector("canvas");
+        const img = qr.querySelector("img");
+
+        const imageUrl = canvas
+          ? canvas.toDataURL("image/png")
+          : img.src;
+
+        const link = document.createElement("a");
+        link.href = imageUrl;
+        link.download = "hitster-" + id + ".png";
+        link.click();
+      };
 
     });
   </script>
