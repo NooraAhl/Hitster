@@ -1,7 +1,8 @@
 
 const tracks = {
   // 1960-LUKU
-  "001": "https://open.spotify.com/track/5Wrh3RUtj1UFo3tyq9UV93?si=7a8533bfcc2e4f15", // 1959 - Mauno Kuusisto - Kertokaa se hänelle
+  "001": "https://open.spotify.com/track/1XunTmhOcj3xwh4b8P3isX?si=40cef5d2480941df", // 1959 - Mauno Kuusisto - Kertokaa se hänelle
+  //"001": "https://open.spotify.com/track/5Wrh3RUtj1UFo3tyq9UV93?si=7a8533bfcc2e4f15", // 1959 - Mauno Kuusisto - Kertokaa se hänelle
   "002": "https://open.spotify.com/track/1XunTmhOcj3xwh4b8P3isX?si=40cef5d2480941df", // 1960 - Elvis Presley - It's Now or Never
   "003": "https://open.spotify.com/track/6kdJ3zRWLtsS4ecVbliyoc?si=45d47350fa5940c7", // 1962 - Ben E. King - Stand by Me
   "004": "https://open.spotify.com/track/5VtaSzYEoPXJ28Qpt4ftXv?si=c1682032b2f845ac", // 1962 - Marion Rung - Tipi-tii
