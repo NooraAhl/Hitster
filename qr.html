@@ -136,7 +136,9 @@
         return;
       }
 
-      const entries = Object.entries(tracks);
+      const entries = Object.entries(tracks).sort((a, b) =>
+      a[0].localeCompare(b[0], undefined, { numeric: true })
+        );
 
       console.log("Tracks määrä:", entries.length);
 
